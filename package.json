@@ -1,0 +1,41 @@
+{
+  "name": "omni-trust",
+  "version": "0.1.0",
+  "description": "Embeddable Trust OS kernel for AI agents: risk catalogue, policy gate, approval rules, hash-chained masked audit, SSRF two-class URL policy, path guard and AES-GCM vault. Zero dependencies, TypeScript, runs on Node 24 natively.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "SPEC.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "keywords": [
+    "ai-agents",
+    "trust",
+    "policy-engine",
+    "approval",
+    "audit-log",
+    "ssrf",
+    "security",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiangyilun666/omni-trust.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiangyilun666/omni-trust/issues"
+  },
+  "homepage": "https://github.com/jiangyilun666/omni-trust#readme"
+}
