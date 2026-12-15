@@ -14,4 +14,4 @@ jobs:
         with:
           node-version: 24
       - name: Run the trust kernel tests (zero dependencies, native TypeScript)
-        run: node --test test/*.test.ts
+        run: node --test

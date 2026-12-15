@@ -8,7 +8,7 @@
 
 - **Zero runtime dependencies** · TypeScript source · Apache-2.0
 - **Runs natively on Node ≥ 22.18 / 24** (Node's built-in TypeScript type stripping) — no build step, no bundler, no `node_modules`
-- **11 test groups, 60+ assertions** via `node --test test/*.test.ts`
+- **11 test cases (70+ assertions)** via `node --test`
 - **Preview (`0.1.x`)**: extracted from a working product, still an early API; your review and issues are welcome.
 
 ---
@@ -124,7 +124,7 @@ The full behavioural contract and test map is in [`SPEC.md`](SPEC.md).
 node --test test/*.test.ts
 ```
 
-11 test groups covering: policy order and permissions, risk levels and unknown-action fallback, approval-rule matching and validation, all eight red lines, two-class SSRF (private/metadata/rebinding/configured-base exception), path containment, audit masking + hash chain + tamper/reorder detection + anchoring, canonical hashing/fingerprints, vault seal/open/wrong-passphrase/rotation/device-key, and catalogue extension.
+11 test cases covering: policy order and permissions, risk levels and unknown-action fallback, approval-rule matching and validation, all eight red lines, two-class SSRF (private/metadata/rebinding/configured-base exception), path containment, audit masking + hash chain + tamper/reorder detection + anchoring, canonical hashing/fingerprints, vault seal/open/wrong-passphrase/rotation/device-key, and catalogue extension.
 
 ## Origin & license
 
