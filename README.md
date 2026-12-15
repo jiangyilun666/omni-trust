@@ -8,7 +8,7 @@
 
 - **Zero runtime dependencies** · TypeScript source · Apache-2.0
 - **Runs natively on Node ≥ 22.18 / 24** (Node's built-in TypeScript type stripping) — no build step, no bundler, no `node_modules`
-- **11 test cases (70+ assertions)** via `node --test`
+- **11 test cases (119 assertion calls)** via `node --test`
 - **Preview (`0.1.x`)**: extracted from a working product, still an early API; your review and issues are welcome.
 
 ---
