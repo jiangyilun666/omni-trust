@@ -1,5 +1,7 @@
 # omni-trust
 
+**中文说明：[README.zh-CN.md](README.zh-CN.md)**
+
 **A small, embeddable Trust OS for AI agents.** One gate every agent action passes through, before anything touches the outside world:
 
 > **e-stop → red lines → connection → network egress → permission → auto-approval rule → risk**
@@ -129,5 +131,7 @@ node --test test/*.test.ts
 ## Origin & license
 
 Extracted from **[Omni](https://github.com/jiangyilun666/omni)** (self-hosted digital employees on your machine; Apache-2.0), where this kernel guards every real action across GitHub, Gitea, Notion, QQ and local tools. In Omni the same rules drive dry-runs, approval snapshots bound to parameter fingerprints, e-stop, audit and the two-class URL policy — see that repository's `docs/ARCHITECTURE.md` and `docs/CONTRACTS.md`.
+
+Related demo: **[omni-evidence-demo](https://github.com/jiangyilun666/omni-evidence-demo)** — an end-to-end evidence-chain demo of the sibling projects (omni-guard, omni-receipt, agent-supply); it does not depend on this package.
 
 Apache-2.0. Copyright 2026 Omni contributors.
