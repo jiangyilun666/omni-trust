@@ -1,5 +1,8 @@
 # omni-trust
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/jiangyilun666/omni-trust/badge)](https://scorecard.dev/viewer/?uri=github.com/jiangyilun666/omni-trust)
+
+
 **中文说明：[README.zh-CN.md](README.zh-CN.md)**
 
 **A small, embeddable Trust OS for AI agents.** One gate every agent action passes through, before anything touches the outside world:
